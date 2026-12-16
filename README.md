@@ -5,7 +5,7 @@ Eventora is a responsive front-end event discovery and registration website buil
 ## Project links
 
 - **Public GitHub repository:** https://github.com/Subhendu-kd/eventora-event-management
-- **Live deployed website:** https://eventora-event-management-llc1.onrender.com
+- **Live deployed website:** https://eventora-live-final.onrender.com
 
 ## Features
 
