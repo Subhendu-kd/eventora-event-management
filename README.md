@@ -1,58 +1,57 @@
 # Eventora — Responsive Event Management Website
 
-Eventora is a front-end academic project built with **HTML5, CSS3 and vanilla JavaScript**. It demonstrates event discovery and browser-side event registration.
+Eventora is a responsive front-end event discovery and registration website built with **HTML5, CSS3 and vanilla JavaScript**. It is a student project demonstrating a clear event discovery journey from search through registration confirmation.
 
 ## Project links
 
-- GitHub repository: https://github.com/Subhendu-kd/eventora-event-management
-- Live website: Deployment is being configured; the verified public URL will be added here after the hosting service finishes publishing the site.
+- **Public GitHub repository:** https://github.com/Subhendu-kd/eventora-event-management
+- **Live deployed website:** https://eventora-event-management-llc1.onrender.com
 
 ## Features
 
-- Responsive homepage with event cards and event information
-- Keyword search across event title, category, venue and description
-- Category filters: Music, Technology, Art, Food, Wellness and Business
+- Responsive layout for desktop, tablet and mobile screens
+- Nine sample events with category, date, time, venue, image, price and description
+- Keyword search across event titles, categories, venues and descriptions
+- Category filtering using category chips and a select menu
 - Event detail dialog
-- Registration form for full name, email, phone number and attendee count
-- JavaScript input validation and confirmation dialog
-- Registration records saved in browser localStorage
-- Light/dark theme toggle with saved preference
+- Registration form with name, email, phone, attendee count and consent validation
+- Registration confirmation dialog
+- Browser localStorage for registration records and saved theme preference
+- Dark/light theme toggle
+- Live countdown to the featured event
+- Subtle entrance and hover animations, with reduced-motion support
 
 ## Project files
 
 | File | Purpose |
 |---|---|
-| `index.html` | Page structure, event discovery area, dialogs and registration form |
-| `styles.css` | Visual design, responsive layouts and theme styles |
-| `script.js` | Sample event data, search, filters, form validation and browser storage |
-| `README.md` | Project overview, setup instructions and implementation notes |
+| `index.html` | Semantic page structure, navigation, event discovery area, dialogs and registration form |
+| `styles.css` | Visual design, CSS Grid/Flexbox layouts, responsive breakpoints, theme colours and animations |
+| `script.js` | Sample event data, rendering, search, category filtering, validation, localStorage and countdown |
+| `README.md` | Project overview, links, local setup and implementation documentation |
 
 ## Run locally
 
-1. Download or clone this repository.
+1. Clone or download this repository.
 2. Open the project folder.
 3. Open `index.html` in a modern browser.
 
-Alternatively, start a local web server from the project folder:
+Alternatively, run a local server from the project folder:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open http://localhost:8000.
+Then visit `http://localhost:8000`. No package installation, framework or build command is required. Event photographs are loaded from Unsplash URLs, so internet access is required for those images.
 
-No package installation, build command or framework is required. This is a static website. Event photographs are loaded from Unsplash URLs, so an internet connection is needed to display them.
+## Implementation overview
 
-## Implementation
+HTML5 provides the page structure and semantic form controls. CSS3 supplies the layout, visual system, responsive media queries, dark-theme variables, transitions and keyframe animations. Vanilla JavaScript defines the sample event dataset, generates event cards, searches and filters events, opens detail and registration dialogs, validates form values, stores demonstration registration records and theme preference in `localStorage`, and updates the featured-event countdown every second.
 
-The website uses semantic HTML for page structure and forms, CSS Grid/Flexbox and media queries for responsive presentation, and vanilla JavaScript for rendering event cards, searching, category filtering, opening event details, validating registration fields, and managing theme and registration preferences with localStorage.
+The countdown is set for 18 January 2027 at 6:30 PM India Standard Time. Registration records are stored under the localStorage key `eventoraRegistrations`.
 
-The sample event catalogue is defined in the JavaScript file. Search matches the event title, category, venue and description. Registration validates the entered name, email and phone number and requires confirmation of the details before saving a record in the current browser.
+## Data, security and project scope
 
-## Data and privacy limitations
-
-This is a front-end demonstration, not a production ticketing service. Registration data is stored only in the current browser under the localStorage key `eventoraRegistrations`. Data is not transmitted to a server, organiser, database or email service. Do not enter real personal information. Browser localStorage is not a secure database.
-
-## Possible production improvements
+This is a **front-end demonstration**, not a production ticketing service. Registration data is stored only in the current browser; it is not sent to a server, organiser, database or email service. No real ticket is issued and no email is sent. Do not enter real personal information. Browser localStorage is not a secure database.
 
 A production system would require a secure backend and database, server-side validation, organiser authentication, privacy and retention controls, email notifications, payment integration and ticket management.
